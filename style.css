@@ -1,0 +1,133 @@
+.container {
+    background-color: rgb(77, 136, 5);
+    color: white;
+    height: 300px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;           /* vertical center */
+    justify-content: space-between;/* left, center, right */
+    padding: 0 50px;
+}
+
+/* Images */
+.tr img,
+.tiller img {
+    width: 180px;
+    height: auto;
+}
+
+/* Center text */
+.text {
+    text-align: center;
+    flex: 1;                       /* pushes text to center */
+}
+
+.tr,
+.tiller {
+    flex: 0;
+}
+.second{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 50px;
+    gap: 40px;
+}
+
+/* Common card style */
+.til,
+.tra{
+    width: 320px;
+    padding: 15px;
+    border: 2px solid rgb(15, 15, 15);   /* black border */
+    text-align: center;        /* center text under image */
+}
+
+/* Images */
+.til img,
+.tra img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;       /* space between image & text */
+}
+
+/* Paragraph */
+.til p,
+.tra p{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+button{
+    padding:10px;
+    background-color: rgb(69, 143, 79);
+    color: white;
+}
+.about{
+    background-color: rgb(10, 10, 10);
+    color: bisque;
+    height:250px;
+}
+.mec{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.tx{
+    margin-left: 200px;
+}
+.mecimg{
+    width:90px;
+    height: auto;
+    margin-right:280px;
+}
+form{
+    background-color:  rgb(159, 252, 171);
+    border: 2px solid rgb(21, 97, 4);
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+.sree{
+    background-color: rgb(7, 135, 7);
+}
+label{
+  font-size: 20px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select{
+  width: 300px;
+  padding: 6px;
+  font-size: 16px;
+  margin-left: 10px;
+}
+button:hover{
+  background-color: rgb(184, 239, 144);
+}
+.preethu{
+    padding: 30px;
+      border-radius: 10px;
+      width: 350px;
+      display: flex;
+      flex-direction: column; /* vertical alignment */
+      gap: 15px; /* spacing between items */
+}
+label {
+      font-weight: bold;
+      text-align: left;
+    }
+
+    input[type="text"],input[type="tel"] ,input[type="number"] ,textarea, button {
+      width: 100%; /* all same width */
+      border-radius: 6px;
+      padding: 10px;
+      border: none;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+  
+
+

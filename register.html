@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SR Automobiles</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body class="sree">
+  <center>
+    <h2 style="color: white;">Purchase Form – SR Automobiles</h2>
+
+    <form method="post" action="https://script.google.com/macros/s/AKfycbw_D977viMFhLQvqzemk-wfTXwfVEkwRVz8lUuVXSWuZc6icUVSnOGkUbQXZibOV_9vVA/exec" onsubmit="showalter(event)">
+      
+      <label for="name">Name:</label><br>
+<input type="text" id="name" name="name" placeholder="Enter your name">
+
+      <br><br>
+
+      <label>
+        Address:
+        <input type="text" name="address" placeholder="Enter your address">
+      </label>
+      <br><br>
+
+      <label>
+        Mobile Number:
+        <input type="tel" name="number" placeholder="Enter your number">
+      </label>
+      <br><br>
+
+      <h3>Product:</h3>
+      <label>
+        <input type="radio" name="product" value="tiller"> Tiller Tines (Blade)
+      </label><br>
+
+      <label>
+        <input type="radio" name="product" value="tractor"> Tractor Tines (Blade)
+      </label><br>
+
+      <label>
+        <input type="radio" name="product" value="both"> Both
+      </label>
+      <br><br>
+
+      <label>Tiller Tines Brand</label><br>
+      <select type="text" name="tillerbrand">
+        <option value="">-- Select Product --</option>
+        <option value="Agrilama-RS1700">Agrilama-RS1700</option>
+        <option value="Sathi-RS1800">Sathi-RS1800</option>
+        <option value="PRYS-RS2000">PRYS-RS2000</option>
+        <option value="VST-RS2770">VST-RS2770</option>
+      </select>
+      <br><br>
+
+      <label>
+        Tiller Tines Quantity
+        <input type="number" name="tillerqty" placeholder="Enter quantity">
+      </label>
+      <br><br>
+
+      <label>Tractor Tines Brand</label><br>
+      <select type="text" name="tractorbrand">
+        <option value="">-- Select Product --</option>
+        <option value="Agrilama-RS2700">Agrilama-RS2700</option>
+        <option value="Sathi-RS2900">Sathi-RS2900</option>
+        <option value="PRYS-RS2900">PRYS-RS2900</option>
+      </select>
+      <br><br>
+
+      <label>
+        Tractor Tines Quantity
+        <input type="number" name="tractorqty" placeholder="Enter quantity">
+      </label>
+      <br><br>
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+      function showalter(event){
+        alert("Thank you for placing the order. We will call you soon.");
+      }
+    </script>
+  </center>
+</body>
+</html>
